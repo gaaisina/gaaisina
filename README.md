@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Valeriia, studying Creative Computing in St.Pölten, building web apps, games and small AI projects. I enjoy turning an idea into something people can use, with a focus on [web development / your direction].
+I'm Valeriia, studying Creative Computing in St.Pölten, building web apps, games and small AI projects. 
 
 ## Projects
 
